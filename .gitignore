@@ -1,0 +1,6 @@
+identifiants_initiaux_*.csv
+etudiants.csv
+test_invalide.csv
+*.log
+*.shx
+.env
